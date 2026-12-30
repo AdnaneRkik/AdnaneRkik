@@ -14,7 +14,7 @@ I build the automation, dashboards, and AI systems businesses run on. Registered
 ## Where to look
 
 - **Portfolio with 22 case studies:** [adnaneautomations.com](https://adnaneautomations.com)
-- The public repos here are demonstration builds and anonymized architecture write-ups. Client code stays with clients; names and data are removed or fabricated, the architecture and results are real.
+- The public repos here are my own projects with sample data, and anonymized write-ups of client work. Client code stays with clients; names and data are removed or changed, the architecture and results are real.
 
 ## Contact
 
