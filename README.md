@@ -62,7 +62,7 @@ Built with: PostgreSQL, Supabase-style<br>
 **More by topic**
 
 - **Claude:** [Office Assistant](https://github.com/AdnaneRkik/cowork-office-assistant) and [Paperwork Assistant](https://github.com/AdnaneRkik/cowork-paperwork-assistant) for Claude Cowork, [Website Assistant](https://github.com/AdnaneRkik/website-assistant), [Ask the Handbook](https://github.com/AdnaneRkik/ask-the-handbook)
-- **Automation:** [Workflow Health Check](https://github.com/AdnaneRkik/workflow-health-check) for n8n and Make, [Agent Repair](https://github.com/AdnaneRkik/agent-repair), a broken n8n support agent fixed step by step, [Follow-up Desk](https://github.com/AdnaneRkik/retool-follow-up-engine) in Retool, [ClickUp Workspace Tune-Up](https://github.com/AdnaneRkik/clickup-workspace-tune-up), [Zoho Project Templates](https://github.com/AdnaneRkik/zoho-project-template-builder)
+- **Automation:** [Workflow Health Check](https://github.com/AdnaneRkik/workflow-health-check) for n8n and Make, [Agent Repair](https://github.com/AdnaneRkik/agent-repair), a broken n8n support agent fixed step by step, [Follow-up Desk](https://github.com/AdnaneRkik/retool-follow-up-engine) in Retool, [Missed Call Desk](https://github.com/AdnaneRkik/gohighlevel-missed-call) for GoHighLevel, [ClickUp Workspace Tune-Up](https://github.com/AdnaneRkik/clickup-workspace-tune-up), [Zoho Project Templates](https://github.com/AdnaneRkik/zoho-project-template-builder)
 - **Documents and calls:** [Inbox to Record](https://github.com/AdnaneRkik/inbox-to-record) for invoices, [Estimate Caller](https://github.com/AdnaneRkik/estimate-follow-up-caller) with a voice agent
 
 ## Client work
@@ -76,7 +76,7 @@ Client code stays with the client. The [case studies](https://github.com/AdnaneR
 - **Data:** BigQuery, SQL, Looker Studio, Power BI, Tableau, Excel
 - **Business tools:** HubSpot, GoHighLevel, Airtable, Shopify, Slack, Stripe
 
-Course badge: [Claude Academy: Claude Code in action](https://academy.claude.com/verify/8f9ab554a22f4f2f1fa78d46d52a79d0), December 2026.
+Course badges: [Claude Academy: Tool use with the Messages API](https://academy.claude.com/verify/f5593e325800f474e945ca025a50a8cc) and [Claude Academy: Claude Code in action](https://academy.claude.com/verify/8f9ab554a22f4f2f1fa78d46d52a79d0), December 2026.
 
 ## Contact
 
