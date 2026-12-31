@@ -76,7 +76,7 @@ Client code stays with the client. The [case studies](https://github.com/AdnaneR
 - **Data:** BigQuery, SQL, Looker Studio, Power BI, Tableau, Excel
 - **Business tools:** HubSpot, GoHighLevel, Airtable, Shopify, Slack, Stripe
 
-Course badges: [Claude Academy: Tool use with the Messages API](https://academy.claude.com/verify/f5593e325800f474e945ca025a50a8cc) and [Claude Academy: Claude Code in action](https://academy.claude.com/verify/8f9ab554a22f4f2f1fa78d46d52a79d0), December 2026.
+Course badges: [Claude Academy: Build an MCP server](https://academy.claude.com/verify/b8a4608e7a003f2d066546d048f8577b), [Claude Academy: Tool use with the Messages API](https://academy.claude.com/verify/f5593e325800f474e945ca025a50a8cc) and [Claude Academy: Claude Code in action](https://academy.claude.com/verify/8f9ab554a22f4f2f1fa78d46d52a79d0), December 2026.
 
 ## Contact
 
